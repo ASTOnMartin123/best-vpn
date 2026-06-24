@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            font-family: "Parastoo Print";
+            text-align: right;
+            direction: rtl;
+        }
+        .main {
+            width: 30%;
+            height: 40%;
+            background-color: rgba(43, 82, 119, 0.61);
+            position: relative;
+            left: 35%;
+            top: 10px;
+            position: absolute;
+            border-radius: 4px;
+        }
+        .main p{
+            font: bolder;
+            font-family: "Parastoo Print";
+            text-align: center;
+            color: white;
+            font-size: 30px;
+        }
+        .main span{
+            color: red;
+            font-size: 40px;
+            position: absolute;
+            right: 30%;
+        }
+        .btn{
+            width: 30%;
+            height: 10%;
+            background-color: #0cad8598;
+            border-radius: 3px;
+            position: absolute;
+            right: 35%;
+            top: 85%;
+            box-shadow: 1px 2px 5px 0 gray;
+            border-color: #0cad8598;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.10s ease;
+        }
+        .btn:hover{
+            box-shadow: 1px 2px 5px 0 black;
+        }
+
+        a{
+            text-decoration: none;
+            color: #fff;
+            font-size: 20px;
+            font-weight: bolder;
+            transition: all 0.1s ease;
+        }
+        a:active{
+            transform: translate(4px);
+            color: #b4f306ad;
+        }
+        .btn:active{
+            background-color: #0749d6;
+        }
+        .image-container img{
+            width: 260px;
+            height: 240px;
+            position: absolute;
+            right: 27%;
+            top: 15%;
+            border-radius: 10px;
+        }
+        .image-container {
+            margin-top: 30px;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.5s ease;
+        }
+
+        .image-container.show {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <p>برای دریافت وی پی ان فوری روی دکمه زیر کلیک کنید.</p><br>
+        <span>توجه تنها باشید.</span>
+        <a  class="btn" href="#" onclick="toggleImage()">Click me</a>
+        <div class="image-container" id="imageContainer">
+            <a href="https://pornhub.com" target="_blank">
+            <img src="https://s34.picofile.com/file/8490715618/_144377975213503606_121.jpg" alt="">
+            </a>
+        </div>
+    </div>
+<script>
+function toggleImage() {
+    var container = document.getElementById('imageContainer');
+    container.classList.toggle('show');
+}
+</script>
+</body>
+</html>
